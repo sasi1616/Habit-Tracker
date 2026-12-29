@@ -101,7 +101,7 @@ export default function Dashboard({ user }) {
 
       {popup && (
         <motion.div initial={{ scale: 0 }} animate={{ scale: 1 }}
-          className="fixed bottom-4 right-4 rounded-xl bg-marigold p-4 font-bold">
+          className="fixed bottom-[4cm] right-4 rounded-xl bg-marigold p-4 font-bold">
           🎉 {popup}
         </motion.div>
       )}
